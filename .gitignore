@@ -16,4 +16,6 @@ manifest/output/
 temp/
 temp.yaml
 bin
+tmp
 **/config/config.yaml
+*.log

@@ -2,14 +2,11 @@ module demo1
 
 go 1.11
 
-require (
-	github.com/Mr-ShiHuaYu/gf/v2 v2.9.4-go111.1.0.20260724134437-8dc36fe9d21c
-	github.com/mattn/go-sqlite3 v1.14.5
-)
+require github.com/Mr-ShiHuaYu/gf/v2 v2.9.4-go111.1.0.20260724134437-8dc36fe9d21c
 
 require (
 	github.com/BurntSushi/toml v1.3.2 // indirect
-	github.com/Mr-ShiHuaYu/gf/contrib/drivers/sqlitecgo/v2 v2.9.4-go111.0.20260724134437-8dc36fe9d21c
+	github.com/Mr-ShiHuaYu/gf/contrib/drivers/mysql/v2 v2.9.4-go111.0.20260724134437-8dc36fe9d21c
 	github.com/clbanning/mxj/v2 v2.7.0 // indirect
 	github.com/fatih/color v1.16.0 // indirect
 	github.com/fsnotify/fsnotify v1.7.0 // indirect
