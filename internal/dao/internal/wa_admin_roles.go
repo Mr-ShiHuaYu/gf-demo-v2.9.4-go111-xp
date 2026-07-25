@@ -1,0 +1,83 @@
+// ==========================================================================
+// Code generated and maintained by GoFrame CLI tool. DO NOT EDIT.
+// ==========================================================================
+
+package internal
+
+import (
+	"context"
+
+	"github.com/Mr-ShiHuaYu/gf/v2/database/gdb"
+	"github.com/Mr-ShiHuaYu/gf/v2/frame/g"
+)
+
+// WaAdminRolesDao is the data access object for the table wa_admin_roles.
+type WaAdminRolesDao struct {
+	table    string              // table is the underlying table name of the DAO.
+	group    string              // group is the database configuration group name of the current DAO.
+	columns  WaAdminRolesColumns // columns contains all the column names of Table for convenient usage.
+	handlers []gdb.ModelHandler  // handlers for customized model modification.
+}
+
+// WaAdminRolesColumns defines and stores column names for the table wa_admin_roles.
+type WaAdminRolesColumns struct {
+	Id      string // 主键
+	RoleId  string // 角色id
+	AdminId string // 管理员id
+}
+
+// waAdminRolesColumns holds the columns for the table wa_admin_roles.
+var waAdminRolesColumns = WaAdminRolesColumns{
+	Id:      "id",
+	RoleId:  "role_id",
+	AdminId: "admin_id",
+}
+
+// NewWaAdminRolesDao creates and returns a new DAO object for table data access.
+func NewWaAdminRolesDao(handlers ...gdb.ModelHandler) *WaAdminRolesDao {
+	return &WaAdminRolesDao{
+		group:    "default",
+		table:    "wa_admin_roles",
+		columns:  waAdminRolesColumns,
+		handlers: handlers,
+	}
+}
+
+// DB retrieves and returns the underlying raw database management object of the current DAO.
+func (dao *WaAdminRolesDao) DB() gdb.DB {
+	return g.DB(dao.group)
+}
+
+// Table returns the table name of the current DAO.
+func (dao *WaAdminRolesDao) Table() string {
+	return dao.table
+}
+
+// Columns returns all column names of the current DAO.
+func (dao *WaAdminRolesDao) Columns() WaAdminRolesColumns {
+	return dao.columns
+}
+
+// Group returns the database configuration group name of the current DAO.
+func (dao *WaAdminRolesDao) Group() string {
+	return dao.group
+}
+
+// Ctx creates and returns a Model for the current DAO. It automatically sets the context for the current operation.
+func (dao *WaAdminRolesDao) Ctx(ctx context.Context) *gdb.Model {
+	model := dao.DB().Model(dao.table)
+	for _, handler := range dao.handlers {
+		model = handler(model)
+	}
+	return model.Safe().Ctx(ctx)
+}
+
+// Transaction wraps the transaction logic using function f.
+// It rolls back the transaction and returns the error if function f returns a non-nil error.
+// It commits the transaction and returns nil if function f returns nil.
+//
+// Note: Do not commit or roll back the transaction in function f,
+// as it is automatically handled by this function.
+func (dao *WaAdminRolesDao) Transaction(ctx context.Context, f func(ctx context.Context, tx gdb.TX) error) (err error) {
+	return dao.Ctx(ctx).Transaction(ctx, f)
+}

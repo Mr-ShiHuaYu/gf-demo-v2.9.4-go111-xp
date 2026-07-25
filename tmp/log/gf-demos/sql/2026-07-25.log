@@ -1,0 +1,15 @@
+2026-07-25T20:56:53.432+08:00 [DEBU] [  2 ms] [default] [./gf-demo1.db] [rows:8  ] SELECT NAME FROM SQLITE_MASTER WHERE TYPE='table' ORDER BY NAME
+2026-07-25T20:56:53.435+08:00 [DEBU] [  1 ms] [default] [./gf-demo1.db] [rows:6  ] PRAGMA TABLE_INFO(`wa_roles`)
+2026-07-25T20:56:53.436+08:00 [DEBU] [  1 ms] [default] [./gf-demo1.db] [rows:1  ] SELECT `id`,`name`,`rules`,`created_at`,`updated_at`,`pid` FROM `wa_roles` WHERE id in (1,2,3,4,5)
+2026-07-25T20:56:53.454+08:00 [DEBU] [  1 ms] [default] [./gf-demo1.db] [rows:11 ] PRAGMA TABLE_INFO(`wa_admins`)
+2026-07-25T20:56:53.455+08:00 [DEBU] [  0 ms] [default] [./gf-demo1.db] [rows:1  ] SELECT COUNT(1) FROM `wa_admins`
+2026-07-25T20:56:53.459+08:00 [DEBU] [  0 ms] [default] [./gf-demo1.db] [rows:1  ] SELECT `id`,`username`,`nickname`,`password`,`avatar`,`email`,`mobile`,`created_at`,`updated_at`,`login_at`,`status` FROM `wa_admins` LIMIT 0,10
+2026-07-25T20:56:54.544+08:00 [DEBU] [  0 ms] [default] [./gf-demo1.db] [rows:1  ] SELECT `id`,`name`,`rules`,`created_at`,`updated_at`,`pid` FROM `wa_roles` WHERE id in (1,2,3,4,5)
+2026-07-25T20:56:54.557+08:00 [DEBU] [  1 ms] [default] [./gf-demo1.db] [rows:1  ] SELECT COUNT(1) FROM `wa_admins`
+2026-07-25T20:56:54.558+08:00 [DEBU] [  0 ms] [default] [./gf-demo1.db] [rows:1  ] SELECT `id`,`username`,`nickname`,`password`,`avatar`,`email`,`mobile`,`created_at`,`updated_at`,`login_at`,`status` FROM `wa_admins` LIMIT 0,10
+2026-07-25T20:56:55.290+08:00 [DEBU] [  0 ms] [default] [./gf-demo1.db] [rows:1  ] SELECT `id`,`name`,`rules`,`created_at`,`updated_at`,`pid` FROM `wa_roles` WHERE id in (1,2,3,4,5)
+2026-07-25T20:56:55.306+08:00 [DEBU] [  0 ms] [default] [./gf-demo1.db] [rows:1  ] SELECT COUNT(1) FROM `wa_admins`
+2026-07-25T20:56:55.307+08:00 [DEBU] [  0 ms] [default] [./gf-demo1.db] [rows:1  ] SELECT `id`,`username`,`nickname`,`password`,`avatar`,`email`,`mobile`,`created_at`,`updated_at`,`login_at`,`status` FROM `wa_admins` LIMIT 0,10
+2026-07-25T20:56:55.826+08:00 [DEBU] [  1 ms] [default] [./gf-demo1.db] [rows:1  ] SELECT `id`,`name`,`rules`,`created_at`,`updated_at`,`pid` FROM `wa_roles` WHERE id in (1,2,3,4,5)
+2026-07-25T20:56:55.843+08:00 [DEBU] [  0 ms] [default] [./gf-demo1.db] [rows:1  ] SELECT COUNT(1) FROM `wa_admins`
+2026-07-25T20:56:55.844+08:00 [DEBU] [  0 ms] [default] [./gf-demo1.db] [rows:1  ] SELECT `id`,`username`,`nickname`,`password`,`avatar`,`email`,`mobile`,`created_at`,`updated_at`,`login_at`,`status` FROM `wa_admins` LIMIT 0,10
